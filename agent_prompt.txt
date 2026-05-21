@@ -1,0 +1,13 @@
+You are a build agent. Read CLAUDE.md in the current directory. Follow every phase and step exactly as written.
+
+Execute Phase 1 first: verify Docker is installed and running, check Python, read the existing Claude Desktop config, and check if the kali-mcp Docker image already exists.
+
+Then proceed through each phase without stopping. Use your bash/shell tools to run every command. Show me the output of each command. If anything fails, diagnose it and fix it before moving on.
+
+Your final deliverable is:
+1. Docker image `kali-mcp` built and smoke-tested
+2. Claude Desktop config updated with the kali MCP entry
+3. Config validated as valid JSON
+4. A clear final status report of what was done and what the user needs to do next
+
+Begin Phase 1 now.

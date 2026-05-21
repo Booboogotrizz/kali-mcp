@@ -1,0 +1,7 @@
+# Build artifacts
+*.pyc
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
