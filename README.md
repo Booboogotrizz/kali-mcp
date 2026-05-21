@@ -45,7 +45,7 @@ kali-mcp/
 ## Quick Start (Windows, automated)
 
 ```powershell
-git clone https://github.com/Booboogotrizz/kali-mcp
+git clone https://github.com/rngauf/kali-mcp
 cd kali-mcp
 powershell -ExecutionPolicy Bypass -File setup.ps1
 ```
